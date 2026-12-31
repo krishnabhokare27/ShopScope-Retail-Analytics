@@ -1,0 +1,3 @@
+ShopScope project generated.
+Demo data: synthetic (600 records); use download_dataset.py to fetch the public CSV.
+Pipeline tested in the build environment. Streamlit dashboard source included; Streamlit itself was not installed in the build environment, so launch it locally after installing requirements.

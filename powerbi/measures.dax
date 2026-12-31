@@ -1,0 +1,28 @@
+Customer Records = DISTINCTCOUNT(customer_behavior[customer_id])
+
+Observed Purchase Amount = SUM(customer_behavior[purchase_amount_usd])
+
+Average Purchase Amount = AVERAGE(customer_behavior[purchase_amount_usd])
+
+Average Review Rating = AVERAGE(customer_behavior[review_rating])
+
+Discount Usage % =
+DIVIDE(
+    CALCULATE([Customer Records], customer_behavior[has_discount] = 1),
+    [Customer Records],
+    0
+)
+
+Promo Code Usage % =
+DIVIDE(
+    CALCULATE([Customer Records], customer_behavior[has_promo_code] = 1),
+    [Customer Records],
+    0
+)
+
+Subscriber Share % =
+DIVIDE(
+    CALCULATE([Customer Records], customer_behavior[is_subscriber] = 1),
+    [Customer Records],
+    0
+)

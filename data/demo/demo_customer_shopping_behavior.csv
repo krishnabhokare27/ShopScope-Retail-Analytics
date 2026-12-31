@@ -1,0 +1,601 @@
+Customer ID,Age,Gender,Item Purchased,Category,Purchase Amount (USD),Location,Size,Color,Season,Review Rating,Subscription Status,Shipping Type,Discount Applied,Promo Code Used,Previous Purchases,Payment Method,Frequency of Purchases
+1,64,Male,Shoes,Footwear,97,Georgia,L,Purple,Fall,3.2,Yes,Next Day Air,No,No,48,Debit Card,Bi-Weekly
+2,56,Female,Blouse,Clothing,20,Michigan,M,Blue,Summer,3.3,Yes,Express,Yes,Yes,38,Credit Card,Quarterly
+3,33,Female,Hat,Accessories,48,Illinois,M,Beige,Spring,4.6,No,2-Day Shipping,Yes,No,4,Venmo,Quarterly
+4,59,Female,Dress,Clothing,62,Nevada,S,Brown,Fall,4.4,No,Express,No,No,7,PayPal,Quarterly
+5,39,Female,Shoes,Footwear,86,Pennsylvania,M,White,Winter,4.4,No,Store Pickup,No,No,25,Venmo,Monthly
+6,46,Female,Sandals,Footwear,54,Illinois,L,Olive,Summer,,No,Standard,Yes,Yes,5,Debit Card,Every 3 Months
+7,36,Male,Socks,Clothing,71,Georgia,M,Purple,Winter,3.5,No,Store Pickup,Yes,Yes,16,Debit Card,Annually
+8,35,Male,Hoodie,Clothing,57,Washington,L,Green,Winter,3.5,No,Store Pickup,No,No,33,PayPal,Quarterly
+9,49,Female,Scarf,Accessories,100,Colorado,L,Pink,Winter,3.2,Yes,Standard,No,No,47,Credit Card,Bi-Weekly
+10,64,Male,Dress,Clothing,52,Michigan,M,Blue,Winter,4.4,No,2-Day Shipping,Yes,Yes,33,Debit Card,Annually
+11,21,Male,Sweater,Clothing,90,Texas,L,Beige,Winter,2.6,No,Standard,No,No,6,PayPal,Annually
+12,20,Female,Sneakers,Footwear,43,Colorado,L,White,Fall,5.0,No,2-Day Shipping,No,No,30,Credit Card,Monthly
+13,31,Female,Skirt,Clothing,45,Washington,L,Gray,Winter,,Yes,2-Day Shipping,No,No,15,Credit Card,Annually
+14,52,Female,Shorts,Clothing,34,Arizona,M,Purple,Winter,3.7,No,Standard,Yes,Yes,26,Debit Card,Weekly
+15,21,Male,Boots,Footwear,69,Michigan,S,Maroon,Fall,4.7,No,Store Pickup,No,No,43,Credit Card,Monthly
+16,62,Female,Jacket,Outerwear,56,Ohio,S,Pink,Winter,4.4,No,Store Pickup,No,No,28,Cash,Fortnightly
+17,50,Female,Blouse,Clothing,68,Michigan,L,Green,Winter,4.5,No,Free Shipping,Yes,No,16,Credit Card,Fortnightly
+18,63,Female,Hoodie,Clothing,41,Oregon,M,Gray,Fall,4.1,No,2-Day Shipping,No,No,6,Cash,Fortnightly
+19,54,Female,Sunglasses,Accessories,71,Michigan,M,Red,Winter,3.6,Yes,Next Day Air,Yes,No,21,Debit Card,Bi-Weekly
+20,26,Male,Sunglasses,Accessories,51,Illinois,M,Red,Fall,2.5,Yes,Store Pickup,Yes,Yes,47,Cash,Bi-Weekly
+21,67,Male,T-shirt,Clothing,63,Washington,M,Maroon,Winter,4.8,No,Store Pickup,No,No,24,Debit Card,Bi-Weekly
+22,40,Male,Coat,Outerwear,39,Oregon,S,Black,Winter,4.0,No,2-Day Shipping,Yes,Yes,24,Credit Card,Quarterly
+23,57,Female,Pants,Clothing,32,Illinois,M,Black,Spring,3.7,No,Store Pickup,Yes,Yes,15,Bank Transfer,Quarterly
+24,59,Female,Scarf,Accessories,79,Nevada,M,Red,Fall,3.3,Yes,Express,No,No,28,Debit Card,Weekly
+25,21,Female,Shoes,Footwear,63,California,M,Gray,Winter,2.5,No,Store Pickup,No,No,46,Cash,Every 3 Months
+26,40,Female,Skirt,Clothing,86,Virginia,M,Gray,Summer,4.7,No,Next Day Air,Yes,No,33,Credit Card,Quarterly
+27,49,Female,Jacket,Outerwear,62,Nevada,XL,Pink,Winter,3.9,Yes,Next Day Air,Yes,Yes,31,Venmo,Every 3 Months
+28,18,Male,Coat,Outerwear,64,Virginia,L,Black,Fall,3.3,No,Free Shipping,Yes,Yes,8,Credit Card,Annually
+29,20,Female,Shorts,Clothing,75,New York,L,Olive,Winter,4.2,No,2-Day Shipping,Yes,Yes,36,Credit Card,Bi-Weekly
+30,27,Male,Shirt,Clothing,39,Colorado,M,Brown,Spring,3.8,No,Store Pickup,Yes,Yes,1,Venmo,Every 3 Months
+31,48,Female,Sneakers,Footwear,91,Arizona,M,Maroon,Winter,3.4,Yes,Express,No,No,14,Bank Transfer,Monthly
+32,56,Male,T-shirt,Clothing,59,California,L,Black,Spring,3.8,No,2-Day Shipping,No,No,34,Debit Card,Monthly
+33,62,Female,Jeans,Clothing,52,Illinois,M,Pink,Summer,4.9,Yes,Standard,Yes,Yes,25,Credit Card,Fortnightly
+34,53,Female,Sneakers,Footwear,77,Florida,L,Beige,Spring,3.8,Yes,Express,No,No,28,PayPal,Annually
+35,22,Female,Sunglasses,Accessories,93,Georgia,M,Blue,Spring,2.5,Yes,2-Day Shipping,Yes,Yes,37,Cash,Fortnightly
+36,39,Male,Sweater,Clothing,77,Arizona,L,Pink,Summer,2.7,Yes,Next Day Air,No,No,11,Venmo,Bi-Weekly
+37,48,Male,Sunglasses,Accessories,71,Texas,XL,White,Spring,4.3,No,Next Day Air,No,No,39,PayPal,Fortnightly
+38,58,Male,Pants,Clothing,61,Arizona,XL,Black,Summer,3.7,Yes,Standard,No,No,4,Credit Card,Monthly
+39,32,Female,Hoodie,Clothing,67,Virginia,M,Green,Spring,3.9,Yes,Free Shipping,No,No,43,Debit Card,Annually
+40,48,Female,Handbag,Accessories,61,Oregon,L,Beige,Fall,4.5,No,Free Shipping,Yes,No,37,Credit Card,Every 3 Months
+41,29,Male,Sandals,Footwear,58,Georgia,L,Pink,Spring,3.6,No,Free Shipping,Yes,No,23,Venmo,Bi-Weekly
+42,52,Male,Sweater,Clothing,57,Georgia,M,Black,Fall,4.1,Yes,Store Pickup,No,No,29,Bank Transfer,Bi-Weekly
+43,30,Male,Backpack,Accessories,45,Washington,L,Blue,Fall,4.4,Yes,Express,Yes,Yes,24,Debit Card,Annually
+44,51,Male,Hoodie,Clothing,67,Colorado,S,Purple,Winter,3.7,Yes,Express,Yes,No,24,Venmo,Annually
+45,68,Male,Belt,Accessories,71,Texas,L,Gray,Winter,4.1,Yes,Standard,No,No,50,Cash,Annually
+46,59,Male,Sunglasses,Accessories,90,Illinois,XL,Gray,Summer,4.0,Yes,Next Day Air,Yes,No,14,Credit Card,Quarterly
+47,39,Female,Shorts,Clothing,65,Illinois,L,Purple,Fall,4.1,Yes,Free Shipping,No,No,8,PayPal,Bi-Weekly
+48,49,Female,Shorts,Clothing,72,Colorado,L,Blue,Spring,3.0,No,Free Shipping,Yes,Yes,44,Debit Card,Bi-Weekly
+49,57,Male,Jacket,Outerwear,68,Virginia,M,Green,Spring,3.9,No,Store Pickup,No,No,8,Debit Card,Bi-Weekly
+50,61,Female,Sneakers,Footwear,59,Washington,M,Blue,Fall,3.8,No,Free Shipping,Yes,Yes,12,Cash,Weekly
+51,66,Female,Sneakers,Footwear,84,Florida,S,Pink,Winter,3.4,No,Standard,No,No,34,Debit Card,Every 3 Months
+52,68,Male,Sneakers,Footwear,58,Oregon,L,Beige,Spring,4.0,Yes,Express,No,No,49,PayPal,Annually
+53,24,Female,Blouse,Clothing,44,Texas,M,Olive,Winter,3.8,No,2-Day Shipping,Yes,Yes,1,PayPal,Fortnightly
+54,61,Male,Skirt,Clothing,36,Virginia,M,Purple,Winter,5.0,No,Standard,No,No,46,Cash,Monthly
+55,43,Female,Jeans,Clothing,45,Arizona,M,Red,Fall,4.4,Yes,2-Day Shipping,Yes,No,16,Bank Transfer,Every 3 Months
+56,35,Female,Pants,Clothing,36,Georgia,L,White,Fall,3.7,No,Standard,No,No,6,Venmo,Weekly
+57,59,Female,Sandals,Footwear,53,Colorado,M,Gray,Spring,3.1,Yes,Store Pickup,Yes,Yes,34,PayPal,Bi-Weekly
+58,23,Female,Shorts,Clothing,68,Arizona,M,Black,Fall,4.2,Yes,Next Day Air,Yes,Yes,29,PayPal,Fortnightly
+59,38,Female,Backpack,Accessories,77,Virginia,M,Brown,Spring,3.8,No,2-Day Shipping,Yes,Yes,4,Credit Card,Weekly
+60,61,Male,Shirt,Clothing,32,New York,L,Gray,Winter,3.5,Yes,Standard,Yes,No,20,Credit Card,Fortnightly
+61,66,Female,Shirt,Clothing,52,Colorado,L,White,Fall,3.7,No,2-Day Shipping,Yes,Yes,31,Bank Transfer,Bi-Weekly
+62,63,Female,Coat,Outerwear,45,California,XL,Beige,Winter,4.1,No,Next Day Air,No,No,17,Bank Transfer,Quarterly
+63,34,Male,Pants,Clothing,28,Washington,S,Pink,Summer,4.0,No,Express,No,No,3,PayPal,Annually
+64,69,Female,T-shirt,Clothing,62,Texas,M,Olive,Spring,5.0,No,Store Pickup,Yes,Yes,39,Credit Card,Fortnightly
+65,20,Male,Shoes,Footwear,59,Illinois,M,Green,Summer,4.0,No,Free Shipping,Yes,Yes,10,Credit Card,Every 3 Months
+66,68,Male,T-shirt,Clothing,65,Nevada,M,Purple,Fall,4.0,No,Next Day Air,No,No,6,Venmo,Weekly
+67,49,Male,Hat,Accessories,55,Ohio,XL,Black,Fall,4.4,Yes,2-Day Shipping,Yes,No,36,PayPal,Fortnightly
+68,56,Female,Socks,Clothing,71,Georgia,M,Maroon,Winter,4.1,No,Store Pickup,Yes,Yes,5,Bank Transfer,Quarterly
+69,69,Male,Hoodie,Clothing,20,Arizona,M,Blue,Fall,4.1,No,Standard,No,No,23,Bank Transfer,Every 3 Months
+70,44,Male,Sandals,Footwear,71,Georgia,L,Maroon,Fall,4.3,No,Store Pickup,No,No,29,Debit Card,Every 3 Months
+71,45,Male,Shorts,Clothing,69,Ohio,M,Blue,Fall,2.8,No,2-Day Shipping,Yes,No,19,Cash,Quarterly
+72,27,Male,Backpack,Accessories,31,Florida,L,Gray,Fall,5.0,Yes,Express,Yes,Yes,32,Debit Card,Fortnightly
+73,36,Male,Sandals,Footwear,67,New York,M,Red,Winter,4.2,Yes,Store Pickup,Yes,No,13,Credit Card,Quarterly
+74,49,Male,Boots,Footwear,46,Florida,S,Pink,Fall,2.8,No,Store Pickup,No,No,33,Venmo,Annually
+75,22,Male,Gloves,Accessories,76,Ohio,S,Gray,Fall,3.9,Yes,Standard,No,No,44,Debit Card,Bi-Weekly
+76,28,Female,Sunglasses,Accessories,54,Arizona,L,Gray,Winter,4.5,No,Next Day Air,No,No,42,Venmo,Weekly
+77,54,Female,Sunglasses,Accessories,88,California,S,White,Fall,3.9,No,Standard,Yes,Yes,17,Credit Card,Quarterly
+78,34,Female,Sandals,Footwear,27,Arizona,L,Purple,Fall,4.1,No,Standard,Yes,Yes,43,Credit Card,Monthly
+79,58,Female,Pants,Clothing,39,New York,L,Gray,Summer,3.6,No,Store Pickup,No,No,50,PayPal,Fortnightly
+80,28,Female,Jewelry,Accessories,22,Colorado,M,Olive,Summer,3.6,No,Standard,No,No,40,Bank Transfer,Quarterly
+81,47,Male,Hoodie,Clothing,55,Colorado,M,Black,Summer,5.0,No,Standard,No,No,36,Debit Card,Bi-Weekly
+82,37,Male,Shirt,Clothing,26,Virginia,M,Blue,Summer,5.0,No,Free Shipping,No,No,19,Cash,Fortnightly
+83,55,Male,Belt,Accessories,23,Georgia,M,Beige,Spring,3.2,Yes,2-Day Shipping,No,No,42,Venmo,Monthly
+84,21,Male,Shirt,Clothing,68,Oregon,L,Purple,Winter,3.1,No,Express,Yes,Yes,7,Bank Transfer,Weekly
+85,18,Female,Sneakers,Footwear,61,Michigan,S,Blue,Winter,3.3,Yes,Standard,Yes,Yes,2,Debit Card,Fortnightly
+86,25,Female,Sneakers,Footwear,67,Virginia,M,White,Fall,3.3,No,Store Pickup,No,No,44,PayPal,Annually
+87,18,Female,Sneakers,Footwear,28,Pennsylvania,S,Black,Summer,4.4,Yes,Free Shipping,No,No,4,Credit Card,Monthly
+88,50,Male,Hat,Accessories,27,Texas,S,Beige,Spring,4.2,No,Next Day Air,Yes,No,44,PayPal,Annually
+89,27,Male,Coat,Outerwear,72,Ohio,XL,Gray,Winter,3.7,No,Next Day Air,No,No,42,Credit Card,Fortnightly
+90,18,Female,Handbag,Accessories,69,Virginia,L,Black,Fall,4.9,No,Next Day Air,Yes,Yes,15,Debit Card,Quarterly
+91,47,Male,Sandals,Footwear,42,Colorado,S,Olive,Fall,3.5,Yes,Standard,Yes,Yes,17,Venmo,Fortnightly
+92,42,Male,Jacket,Outerwear,63,Georgia,L,Olive,Summer,3.5,Yes,Standard,Yes,Yes,48,Credit Card,Quarterly
+93,45,Female,Sandals,Footwear,31,California,S,Black,Winter,4.4,No,Express,No,No,35,Debit Card,Annually
+94,47,Female,Backpack,Accessories,20,California,S,Pink,Fall,2.5,Yes,2-Day Shipping,Yes,No,43,Cash,Annually
+95,70,Female,Hoodie,Clothing,42,Washington,L,Black,Summer,3.9,No,Free Shipping,No,No,11,Cash,Bi-Weekly
+96,51,Male,Sandals,Footwear,60,Georgia,M,White,Summer,4.2,Yes,Express,No,No,49,PayPal,Annually
+97,63,Female,Belt,Accessories,37,Texas,L,Blue,Fall,3.4,Yes,Express,No,No,39,Cash,Weekly
+98,40,Male,Sandals,Footwear,46,Florida,M,Red,Spring,3.3,No,2-Day Shipping,Yes,No,49,Debit Card,Annually
+99,61,Female,Sneakers,Footwear,50,Florida,L,White,Winter,3.8,No,2-Day Shipping,No,No,47,Credit Card,Monthly
+100,66,Female,Jewelry,Accessories,90,New York,L,White,Fall,4.1,No,2-Day Shipping,Yes,No,32,Bank Transfer,Weekly
+101,48,Male,Socks,Clothing,87,Florida,M,Black,Summer,2.9,No,Store Pickup,No,No,25,Venmo,Monthly
+102,41,Male,Shorts,Clothing,58,Washington,M,Pink,Spring,3.8,No,Next Day Air,Yes,Yes,5,Debit Card,Bi-Weekly
+103,46,Female,Jewelry,Accessories,62,Pennsylvania,XL,Gray,Winter,4.3,No,Express,No,No,37,Credit Card,Fortnightly
+104,59,Male,Sunglasses,Accessories,81,New York,M,Beige,Fall,2.9,Yes,Free Shipping,No,No,35,Credit Card,Weekly
+105,47,Female,Jewelry,Accessories,89,Michigan,M,Brown,Summer,3.5,No,2-Day Shipping,Yes,Yes,8,Debit Card,Every 3 Months
+106,42,Female,Hoodie,Clothing,75,Nevada,L,Black,Winter,4.2,No,Free Shipping,No,No,19,Cash,Every 3 Months
+107,68,Male,Scarf,Accessories,50,Nevada,M,White,Summer,3.6,Yes,Standard,Yes,Yes,33,Debit Card,Fortnightly
+108,29,Male,Blouse,Clothing,52,Colorado,L,Blue,Spring,4.5,Yes,Standard,No,No,28,Credit Card,Weekly
+109,42,Male,Socks,Clothing,79,California,L,Brown,Fall,2.5,Yes,Free Shipping,Yes,Yes,35,Venmo,Weekly
+110,23,Male,Sunglasses,Accessories,38,Colorado,S,Beige,Spring,4.0,Yes,Free Shipping,No,No,30,Bank Transfer,Every 3 Months
+111,70,Female,Dress,Clothing,25,Arizona,L,Gray,Summer,4.2,Yes,Free Shipping,Yes,No,49,Debit Card,Weekly
+112,41,Male,Belt,Accessories,89,Oregon,S,Brown,Fall,4.1,Yes,Next Day Air,Yes,No,19,PayPal,Annually
+113,51,Male,Sneakers,Footwear,52,Georgia,XL,Beige,Spring,4.4,Yes,Express,Yes,Yes,49,Credit Card,Quarterly
+114,58,Female,Coat,Outerwear,84,Colorado,S,Blue,Spring,3.9,No,2-Day Shipping,No,No,41,Venmo,Every 3 Months
+115,23,Female,Hoodie,Clothing,29,New York,L,Purple,Fall,4.0,Yes,Express,Yes,Yes,43,Debit Card,Quarterly
+116,45,Male,Shirt,Clothing,91,Texas,S,Pink,Winter,3.9,No,Store Pickup,No,No,13,PayPal,Every 3 Months
+117,21,Male,Skirt,Clothing,74,Texas,L,White,Winter,3.5,No,Express,No,No,3,PayPal,Weekly
+118,60,Male,Jeans,Clothing,88,Georgia,L,Green,Summer,2.8,Yes,Express,No,No,6,PayPal,Weekly
+119,46,Female,Sunglasses,Accessories,73,New York,M,Purple,Fall,3.0,No,Store Pickup,No,No,16,Credit Card,Annually
+120,33,Male,Sandals,Footwear,23,Ohio,S,Maroon,Summer,3.3,No,2-Day Shipping,Yes,Yes,40,Credit Card,Annually
+121,18,Male,Jewelry,Accessories,93,Michigan,L,Pink,Winter,4.8,No,Store Pickup,No,No,18,PayPal,Quarterly
+122,45,Female,Hat,Accessories,67,Ohio,L,Green,Fall,,Yes,2-Day Shipping,No,No,27,Venmo,Annually
+123,41,Female,Sneakers,Footwear,74,Arizona,S,Brown,Winter,3.2,No,Express,Yes,Yes,31,Credit Card,Fortnightly
+124,68,Female,T-shirt,Clothing,69,Georgia,L,White,Spring,4.5,No,Express,No,No,36,Venmo,Annually
+125,61,Female,Shoes,Footwear,83,Pennsylvania,S,Olive,Winter,4.4,No,Standard,Yes,Yes,14,Cash,Bi-Weekly
+126,57,Male,Backpack,Accessories,51,Pennsylvania,XL,Pink,Fall,5.0,Yes,2-Day Shipping,Yes,No,49,Credit Card,Fortnightly
+127,52,Male,Socks,Clothing,45,Nevada,L,Pink,Winter,3.2,No,Next Day Air,Yes,No,35,Bank Transfer,Fortnightly
+128,32,Male,Shirt,Clothing,35,Florida,S,Olive,Summer,4.2,No,Next Day Air,Yes,Yes,2,PayPal,Every 3 Months
+129,20,Female,Blouse,Clothing,42,California,M,Black,Fall,5.0,No,Free Shipping,No,No,37,Credit Card,Bi-Weekly
+130,37,Female,Blouse,Clothing,76,Washington,M,Blue,Summer,4.8,No,Store Pickup,Yes,Yes,4,Bank Transfer,Bi-Weekly
+131,58,Male,Blouse,Clothing,100,Ohio,XL,Maroon,Summer,3.3,Yes,Standard,No,No,6,Debit Card,Every 3 Months
+132,45,Male,Scarf,Accessories,61,Nevada,XL,Blue,Winter,3.4,No,2-Day Shipping,No,No,24,Bank Transfer,Annually
+133,70,Female,Skirt,Clothing,55,Nevada,L,Olive,Spring,4.4,No,Store Pickup,Yes,Yes,23,Debit Card,Bi-Weekly
+134,50,Male,T-shirt,Clothing,53,Pennsylvania,M,Gray,Winter,3.7,No,Free Shipping,Yes,No,27,Venmo,Quarterly
+135,32,Male,Sandals,Footwear,77,Michigan,L,Beige,Spring,4.6,No,Express,No,No,8,PayPal,Every 3 Months
+136,39,Female,Belt,Accessories,90,Virginia,S,Pink,Spring,3.8,No,Free Shipping,Yes,Yes,50,Cash,Annually
+137,53,Male,Sneakers,Footwear,52,Michigan,L,Purple,Winter,2.9,No,Store Pickup,Yes,Yes,40,Venmo,Weekly
+138,19,Male,Sandals,Footwear,56,Oregon,L,Maroon,Fall,2.5,No,Store Pickup,No,No,16,Cash,Every 3 Months
+139,32,Female,Skirt,Clothing,77,Georgia,M,Blue,Summer,5.0,No,Standard,No,No,30,Credit Card,Fortnightly
+140,51,Male,Hat,Accessories,80,Texas,S,Red,Spring,3.2,No,Standard,Yes,Yes,37,Venmo,Every 3 Months
+141,38,Female,Coat,Outerwear,35,New York,XL,Pink,Spring,4.8,No,Store Pickup,Yes,Yes,18,Debit Card,Bi-Weekly
+142,63,Male,Boots,Footwear,68,Colorado,L,Beige,Spring,3.6,Yes,Free Shipping,Yes,Yes,28,Debit Card,Annually
+143,56,Female,Coat,Outerwear,89,Washington,M,Purple,Spring,3.3,No,Next Day Air,No,No,32,Debit Card,Fortnightly
+144,25,Female,Jeans,Clothing,41,California,L,Pink,Winter,4.2,No,2-Day Shipping,Yes,Yes,2,Debit Card,Monthly
+145,51,Female,Hoodie,Clothing,26,Michigan,L,Olive,Winter,3.7,No,2-Day Shipping,No,No,24,Venmo,Annually
+146,50,Female,Sandals,Footwear,61,Virginia,M,Brown,Summer,3.2,No,Store Pickup,Yes,Yes,34,Bank Transfer,Fortnightly
+147,68,Female,Sneakers,Footwear,20,Ohio,L,Brown,Winter,4.4,No,Next Day Air,No,No,28,Debit Card,Fortnightly
+148,48,Female,Jewelry,Accessories,90,Washington,M,Purple,Fall,4.5,Yes,Express,No,No,17,Credit Card,Monthly
+149,24,Male,Skirt,Clothing,65,Georgia,M,Maroon,Summer,4.2,Yes,Standard,Yes,Yes,2,Venmo,Bi-Weekly
+150,37,Female,Pants,Clothing,42,Texas,XL,Purple,Spring,5.0,No,Next Day Air,No,No,5,PayPal,Annually
+151,32,Female,Sunglasses,Accessories,64,Oregon,M,Beige,Winter,4.3,Yes,Express,No,No,21,Debit Card,Annually
+152,25,Female,Shoes,Footwear,44,Florida,M,Black,Spring,3.7,No,Express,No,No,40,Credit Card,Quarterly
+153,19,Male,Pants,Clothing,54,Florida,L,Olive,Fall,3.4,Yes,Free Shipping,No,No,11,Cash,Monthly
+154,62,Female,Hoodie,Clothing,93,Texas,M,Purple,Fall,5.0,Yes,Express,Yes,Yes,33,Credit Card,Weekly
+155,18,Male,Handbag,Accessories,69,Washington,S,Black,Fall,4.5,No,Standard,No,No,45,PayPal,Annually
+156,19,Male,Jacket,Outerwear,83,Washington,S,Beige,Winter,4.4,Yes,Next Day Air,Yes,Yes,12,Credit Card,Weekly
+157,31,Female,Jacket,Outerwear,70,Texas,M,White,Winter,3.5,No,Standard,Yes,Yes,7,Bank Transfer,Fortnightly
+158,46,Female,Belt,Accessories,51,Washington,XL,Maroon,Fall,3.7,No,Standard,No,No,18,Debit Card,Every 3 Months
+159,18,Male,Scarf,Accessories,57,California,S,Red,Winter,,No,Next Day Air,Yes,No,24,Cash,Monthly
+160,57,Female,Sandals,Footwear,69,Michigan,XL,Olive,Fall,3.6,No,Free Shipping,No,No,25,Venmo,Quarterly
+161,23,Male,Socks,Clothing,47,Florida,M,Red,Spring,3.8,No,Store Pickup,Yes,Yes,1,Debit Card,Monthly
+162,50,Female,Shorts,Clothing,38,Washington,XL,Pink,Fall,4.1,No,Next Day Air,No,No,21,Bank Transfer,Weekly
+163,57,Male,T-shirt,Clothing,42,Virginia,L,Beige,Summer,3.8,Yes,Store Pickup,No,No,14,Credit Card,Annually
+164,62,Female,Blouse,Clothing,27,Oregon,L,Pink,Fall,4.5,No,Next Day Air,No,No,45,Venmo,Monthly
+165,33,Female,Sweater,Clothing,76,Virginia,L,Gray,Summer,4.3,Yes,2-Day Shipping,No,No,31,PayPal,Monthly
+166,50,Male,Jacket,Outerwear,72,Nevada,M,Purple,Spring,4.4,Yes,Next Day Air,No,No,13,Credit Card,Quarterly
+167,30,Female,Scarf,Accessories,59,Georgia,M,Black,Winter,3.3,Yes,Standard,No,No,11,PayPal,Weekly
+168,55,Male,Shirt,Clothing,65,Florida,L,Pink,Spring,3.4,No,Standard,Yes,Yes,34,Venmo,Annually
+169,44,Male,Sunglasses,Accessories,46,Oregon,M,Red,Spring,2.9,Yes,Free Shipping,No,No,22,Debit Card,Annually
+170,34,Male,Sunglasses,Accessories,49,Texas,M,Pink,Spring,2.9,No,Express,Yes,Yes,47,Bank Transfer,Fortnightly
+171,35,Male,Skirt,Clothing,45,Illinois,L,Blue,Winter,4.1,No,Next Day Air,No,No,18,PayPal,Monthly
+172,53,Male,Boots,Footwear,41,Georgia,L,Blue,Spring,4.5,Yes,Free Shipping,No,No,42,Credit Card,Weekly
+173,25,Female,Shorts,Clothing,32,California,M,Brown,Spring,3.8,No,Standard,No,No,18,PayPal,Fortnightly
+174,68,Female,T-shirt,Clothing,20,Illinois,S,Brown,Spring,3.5,No,Next Day Air,No,No,21,Cash,Quarterly
+175,21,Male,Sweater,Clothing,64,Michigan,L,Beige,Summer,4.6,Yes,2-Day Shipping,No,No,8,Credit Card,Bi-Weekly
+176,67,Female,Blouse,Clothing,55,Illinois,M,Maroon,Fall,3.0,No,Free Shipping,Yes,Yes,1,Bank Transfer,Weekly
+177,34,Male,Sunglasses,Accessories,30,Texas,M,Blue,Spring,5.0,Yes,Next Day Air,No,No,10,PayPal,Annually
+178,29,Male,Shoes,Footwear,81,Pennsylvania,M,Red,Fall,3.2,No,Free Shipping,Yes,Yes,48,Credit Card,Every 3 Months
+179,60,Male,Jacket,Outerwear,30,New York,L,Pink,Winter,4.5,No,Store Pickup,Yes,Yes,2,Debit Card,Weekly
+180,23,Male,Handbag,Accessories,52,Nevada,M,Maroon,Winter,4.3,No,Express,Yes,Yes,28,Cash,Weekly
+181,45,Male,Blouse,Clothing,45,Illinois,L,Olive,Fall,4.1,Yes,2-Day Shipping,No,No,21,Credit Card,Fortnightly
+182,61,Male,Pants,Clothing,20,Ohio,L,Purple,Summer,3.8,Yes,Standard,No,No,31,Debit Card,Monthly
+183,35,Female,Hoodie,Clothing,56,Arizona,XL,Beige,Summer,4.9,No,Next Day Air,No,No,30,PayPal,Every 3 Months
+184,20,Male,Belt,Accessories,92,Ohio,L,Pink,Fall,4.8,Yes,Next Day Air,Yes,Yes,45,Venmo,Bi-Weekly
+185,24,Male,Jacket,Outerwear,48,Illinois,L,Black,Winter,3.1,No,Express,No,No,42,PayPal,Quarterly
+186,64,Female,Shoes,Footwear,73,Illinois,XL,Green,Winter,4.1,Yes,Free Shipping,No,No,28,PayPal,Quarterly
+187,40,Male,Shoes,Footwear,44,Oregon,M,Olive,Winter,3.6,Yes,Express,No,No,50,PayPal,Bi-Weekly
+188,65,Male,Jeans,Clothing,75,Georgia,L,Red,Summer,4.3,No,Express,Yes,Yes,35,Credit Card,Every 3 Months
+189,59,Female,Gloves,Accessories,49,Georgia,L,Green,Spring,4.7,Yes,Express,No,No,26,Venmo,Annually
+190,22,Male,Sandals,Footwear,64,Georgia,L,Blue,Winter,3.6,No,Standard,No,No,22,Venmo,Quarterly
+191,60,Male,Sweater,Clothing,58,Colorado,M,Blue,Winter,3.7,Yes,Free Shipping,No,No,50,Debit Card,Monthly
+192,64,Male,Jacket,Outerwear,74,Illinois,M,Maroon,Winter,,No,2-Day Shipping,No,No,2,Cash,Weekly
+193,58,Male,Sneakers,Footwear,98,Washington,L,Red,Summer,3.8,No,Store Pickup,Yes,Yes,44,Credit Card,Fortnightly
+194,37,Female,Shoes,Footwear,67,Washington,M,Blue,Fall,3.1,Yes,2-Day Shipping,No,No,45,Debit Card,Quarterly
+195,37,Male,Sandals,Footwear,48,Ohio,S,Purple,Spring,4.3,Yes,Standard,Yes,No,28,Debit Card,Annually
+196,35,Female,Shorts,Clothing,66,New York,L,Black,Summer,3.7,No,Next Day Air,Yes,Yes,48,Credit Card,Weekly
+197,39,Female,Shorts,Clothing,45,Texas,M,White,Summer,5.0,No,Free Shipping,Yes,Yes,23,Cash,Monthly
+198,25,Male,Skirt,Clothing,47,Ohio,M,White,Fall,3.9,Yes,Standard,Yes,Yes,15,Credit Card,Weekly
+199,56,Female,Boots,Footwear,78,Illinois,M,Red,Spring,3.4,Yes,Express,Yes,Yes,17,Credit Card,Weekly
+200,53,Female,Coat,Outerwear,69,Virginia,L,Maroon,Summer,4.5,Yes,Standard,Yes,No,17,PayPal,Fortnightly
+201,53,Male,Jacket,Outerwear,85,Arizona,M,White,Fall,4.0,No,Store Pickup,No,No,50,Credit Card,Annually
+202,70,Female,Shorts,Clothing,44,Arizona,XL,Olive,Spring,4.4,Yes,Standard,No,No,33,Credit Card,Weekly
+203,38,Male,Shirt,Clothing,22,Pennsylvania,M,Brown,Fall,5.0,No,Express,Yes,Yes,18,Credit Card,Bi-Weekly
+204,24,Male,Backpack,Accessories,58,Arizona,XL,White,Spring,4.3,No,2-Day Shipping,Yes,Yes,27,PayPal,Bi-Weekly
+205,41,Female,Socks,Clothing,53,Washington,S,Olive,Winter,3.7,No,2-Day Shipping,Yes,Yes,19,Venmo,Weekly
+206,53,Female,Shirt,Clothing,55,Michigan,XL,Red,Fall,2.5,No,Standard,Yes,Yes,39,PayPal,Fortnightly
+207,68,Male,Socks,Clothing,36,Oregon,S,Purple,Fall,2.5,Yes,2-Day Shipping,No,No,7,PayPal,Bi-Weekly
+208,54,Male,Gloves,Accessories,46,Florida,L,Maroon,Winter,2.6,No,Store Pickup,Yes,Yes,16,Credit Card,Monthly
+209,66,Male,Backpack,Accessories,47,Illinois,XL,Beige,Fall,4.1,No,Next Day Air,No,No,14,Cash,Bi-Weekly
+210,22,Female,Boots,Footwear,77,Florida,M,White,Fall,3.7,No,2-Day Shipping,Yes,Yes,32,PayPal,Bi-Weekly
+211,57,Female,T-shirt,Clothing,20,Washington,L,Black,Fall,3.3,Yes,Express,No,No,7,PayPal,Every 3 Months
+212,29,Male,Blouse,Clothing,30,Illinois,L,Beige,Fall,,No,2-Day Shipping,No,No,11,Venmo,Monthly
+213,64,Male,Scarf,Accessories,61,Arizona,M,Blue,Spring,4.2,Yes,Next Day Air,No,No,8,Cash,Bi-Weekly
+214,25,Male,Socks,Clothing,85,Washington,L,Gray,Spring,5.0,No,2-Day Shipping,No,No,13,PayPal,Every 3 Months
+215,42,Male,Shirt,Clothing,75,Arizona,M,White,Winter,3.1,No,Express,No,No,49,Cash,Weekly
+216,68,Male,Socks,Clothing,56,Georgia,L,White,Spring,4.9,Yes,Free Shipping,Yes,No,18,Debit Card,Every 3 Months
+217,29,Female,Scarf,Accessories,63,Illinois,S,Green,Summer,4.7,Yes,Standard,Yes,Yes,32,Venmo,Monthly
+218,54,Female,Jacket,Outerwear,35,Washington,M,Purple,Winter,3.8,No,Store Pickup,Yes,Yes,8,PayPal,Monthly
+219,26,Female,Jacket,Outerwear,98,Oregon,L,Beige,Summer,3.6,No,2-Day Shipping,Yes,No,21,Bank Transfer,Annually
+220,61,Male,Hoodie,Clothing,86,Michigan,S,Green,Summer,4.5,No,Express,Yes,Yes,19,Credit Card,Fortnightly
+221,22,Female,Jacket,Outerwear,81,Colorado,M,Green,Fall,4.4,Yes,Free Shipping,Yes,Yes,19,PayPal,Monthly
+222,64,Male,Backpack,Accessories,32,Florida,M,Pink,Fall,3.8,No,Free Shipping,No,No,48,Debit Card,Fortnightly
+223,66,Male,Shoes,Footwear,62,Florida,M,Pink,Fall,3.8,No,Standard,No,No,11,Venmo,Bi-Weekly
+224,42,Male,Pants,Clothing,42,Colorado,M,Brown,Spring,4.0,No,Next Day Air,No,No,4,PayPal,Every 3 Months
+225,55,Female,Skirt,Clothing,55,Ohio,M,Maroon,Winter,4.5,Yes,Standard,No,No,1,Cash,Fortnightly
+226,69,Male,T-shirt,Clothing,49,California,S,Green,Fall,4.3,No,Free Shipping,Yes,Yes,8,Credit Card,Monthly
+227,53,Male,Hat,Accessories,85,Washington,M,Gray,Fall,4.2,No,Express,No,No,19,Credit Card,Fortnightly
+228,27,Female,Sandals,Footwear,20,Ohio,M,Purple,Summer,3.9,No,Store Pickup,No,No,23,Venmo,Weekly
+229,47,Female,Hoodie,Clothing,47,Georgia,L,Black,Fall,4.0,No,Free Shipping,No,No,43,PayPal,Bi-Weekly
+230,65,Male,Shoes,Footwear,37,Colorado,M,Brown,Fall,3.4,Yes,Store Pickup,No,No,38,Debit Card,Bi-Weekly
+231,31,Male,Blouse,Clothing,46,Michigan,L,Gray,Winter,,No,Standard,No,No,50,Venmo,Bi-Weekly
+232,56,Female,Skirt,Clothing,61,Pennsylvania,L,Beige,Fall,,No,Store Pickup,No,No,11,Venmo,Fortnightly
+233,58,Male,Sandals,Footwear,44,Michigan,S,White,Fall,3.0,No,Store Pickup,Yes,No,50,Venmo,Annually
+234,51,Male,Blouse,Clothing,71,Arizona,XL,Gray,Summer,4.1,Yes,Free Shipping,Yes,Yes,26,Cash,Quarterly
+235,29,Female,Socks,Clothing,79,Oregon,L,White,Fall,3.5,Yes,Free Shipping,No,No,15,PayPal,Fortnightly
+236,63,Female,Shirt,Clothing,59,New York,M,Green,Fall,3.9,No,Store Pickup,Yes,Yes,31,Venmo,Quarterly
+237,18,Male,Hoodie,Clothing,79,Washington,XL,Purple,Summer,4.2,Yes,Next Day Air,Yes,Yes,23,Credit Card,Bi-Weekly
+238,60,Female,Handbag,Accessories,79,Arizona,L,Pink,Spring,3.3,Yes,Standard,No,No,38,Debit Card,Bi-Weekly
+239,23,Female,Jeans,Clothing,91,Illinois,S,Brown,Summer,4.6,Yes,Standard,No,No,25,Credit Card,Fortnightly
+240,55,Male,Shirt,Clothing,41,California,L,White,Fall,4.5,No,Standard,No,No,20,Cash,Fortnightly
+241,21,Male,Skirt,Clothing,78,Nevada,L,Black,Fall,3.9,No,Next Day Air,Yes,Yes,47,Venmo,Every 3 Months
+242,58,Male,Coat,Outerwear,95,Oregon,L,Brown,Winter,3.3,No,Next Day Air,Yes,Yes,12,Venmo,Fortnightly
+243,60,Female,Sunglasses,Accessories,54,Georgia,M,Olive,Winter,3.7,No,Store Pickup,Yes,Yes,35,Bank Transfer,Bi-Weekly
+244,21,Female,Sandals,Footwear,30,Nevada,M,Black,Winter,3.5,No,Free Shipping,No,No,35,PayPal,Fortnightly
+245,56,Female,Shoes,Footwear,67,Florida,S,Brown,Winter,5.0,No,Next Day Air,No,No,5,Cash,Annually
+246,47,Female,Scarf,Accessories,34,Florida,S,White,Summer,5.0,No,Store Pickup,Yes,Yes,17,Cash,Monthly
+247,35,Male,Sandals,Footwear,80,Arizona,M,Maroon,Winter,3.8,Yes,Express,Yes,Yes,50,Cash,Fortnightly
+248,27,Male,Jeans,Clothing,71,Arizona,M,Maroon,Winter,3.1,No,2-Day Shipping,No,No,12,Cash,Annually
+249,39,Female,Shirt,Clothing,82,Georgia,L,Red,Spring,3.9,Yes,Express,Yes,Yes,28,Bank Transfer,Annually
+250,25,Female,Shirt,Clothing,53,Pennsylvania,L,Red,Summer,3.5,Yes,Free Shipping,No,No,21,Debit Card,Weekly
+251,18,Female,Scarf,Accessories,36,Washington,M,Olive,Spring,3.3,Yes,Next Day Air,No,No,42,Cash,Weekly
+252,33,Female,Shoes,Footwear,41,Virginia,M,Blue,Fall,5.0,Yes,Store Pickup,No,No,14,Debit Card,Weekly
+253,32,Male,Scarf,Accessories,95,Washington,M,Olive,Spring,3.5,Yes,Next Day Air,No,No,37,Credit Card,Quarterly
+254,40,Male,Scarf,Accessories,41,Illinois,M,Blue,Summer,3.3,No,Next Day Air,Yes,No,21,Debit Card,Every 3 Months
+255,64,Male,Jeans,Clothing,59,Arizona,L,Olive,Spring,3.4,Yes,Store Pickup,No,No,32,PayPal,Quarterly
+256,61,Female,Sunglasses,Accessories,77,Colorado,S,Green,Summer,4.0,No,Standard,No,No,23,Bank Transfer,Fortnightly
+257,55,Male,Belt,Accessories,45,Nevada,L,Pink,Spring,3.2,No,Next Day Air,No,No,39,Debit Card,Weekly
+258,40,Male,Jeans,Clothing,84,Nevada,L,White,Fall,2.8,Yes,Next Day Air,No,No,29,Credit Card,Annually
+259,35,Female,Sandals,Footwear,25,Illinois,S,Red,Winter,4.0,No,Free Shipping,No,No,16,Cash,Monthly
+260,40,Female,Sneakers,Footwear,58,Michigan,M,Black,Winter,3.0,No,Standard,Yes,Yes,43,Credit Card,Bi-Weekly
+261,43,Male,Coat,Outerwear,59,New York,M,Purple,Fall,4.1,No,Standard,Yes,Yes,39,Cash,Every 3 Months
+262,41,Female,Pants,Clothing,67,Texas,S,Pink,Summer,4.3,Yes,Store Pickup,No,No,3,Credit Card,Annually
+263,67,Male,Backpack,Accessories,65,California,L,Pink,Spring,3.8,Yes,Standard,Yes,Yes,29,PayPal,Fortnightly
+264,24,Male,Shoes,Footwear,59,Virginia,L,Pink,Winter,4.7,Yes,Store Pickup,No,No,46,Cash,Annually
+265,23,Female,Boots,Footwear,51,Michigan,L,Pink,Winter,3.9,No,Next Day Air,No,No,41,Credit Card,Monthly
+266,58,Female,T-shirt,Clothing,31,Arizona,M,Blue,Summer,3.9,No,2-Day Shipping,Yes,Yes,46,Debit Card,Every 3 Months
+267,66,Female,Belt,Accessories,76,Ohio,M,Maroon,Fall,2.9,No,Store Pickup,No,No,38,Debit Card,Monthly
+268,49,Female,Coat,Outerwear,89,Ohio,M,Purple,Summer,3.6,No,Free Shipping,Yes,No,50,Debit Card,Annually
+269,37,Female,Sandals,Footwear,58,Washington,XL,Beige,Summer,5.0,No,2-Day Shipping,No,No,19,Cash,Monthly
+270,39,Female,Boots,Footwear,87,California,XL,Beige,Fall,4.5,Yes,Standard,No,No,47,Credit Card,Weekly
+271,25,Female,Jacket,Outerwear,93,Nevada,S,Olive,Fall,3.7,Yes,2-Day Shipping,No,No,42,Debit Card,Monthly
+272,18,Male,Sneakers,Footwear,86,Virginia,M,Brown,Fall,3.4,No,Express,No,No,18,Venmo,Bi-Weekly
+273,63,Female,Jacket,Outerwear,74,Florida,S,White,Fall,4.8,No,Free Shipping,No,No,19,Venmo,Bi-Weekly
+274,41,Female,Socks,Clothing,100,Michigan,S,Gray,Fall,3.4,Yes,2-Day Shipping,No,No,25,Cash,Quarterly
+275,37,Male,Shoes,Footwear,20,Virginia,S,Black,Spring,3.7,Yes,Standard,No,No,14,PayPal,Quarterly
+276,65,Male,Belt,Accessories,73,Oregon,L,Brown,Summer,4.0,No,Next Day Air,No,No,41,Bank Transfer,Every 3 Months
+277,22,Male,Shorts,Clothing,81,Colorado,M,Beige,Fall,3.8,No,Standard,Yes,Yes,37,Credit Card,Annually
+278,22,Female,T-shirt,Clothing,38,Texas,L,Olive,Winter,3.9,Yes,Store Pickup,Yes,Yes,26,Cash,Quarterly
+279,67,Female,Dress,Clothing,54,Illinois,L,Red,Spring,4.0,Yes,Express,No,No,28,PayPal,Annually
+280,64,Male,Hoodie,Clothing,73,Colorado,M,Red,Fall,2.7,Yes,Standard,Yes,Yes,32,PayPal,Every 3 Months
+281,57,Female,Sweater,Clothing,64,Colorado,L,Brown,Winter,4.5,No,Next Day Air,No,No,50,Cash,Bi-Weekly
+282,26,Male,Coat,Outerwear,47,Pennsylvania,M,White,Fall,4.7,No,Free Shipping,No,No,16,Bank Transfer,Weekly
+283,50,Male,Dress,Clothing,90,Washington,XL,Gray,Winter,3.9,No,Next Day Air,No,No,41,Venmo,Quarterly
+284,53,Female,Gloves,Accessories,53,Texas,S,Maroon,Fall,3.7,Yes,Express,No,No,41,Credit Card,Bi-Weekly
+285,50,Male,Jeans,Clothing,71,Florida,XL,Pink,Spring,3.5,No,Free Shipping,Yes,Yes,31,Credit Card,Annually
+286,36,Male,Sneakers,Footwear,59,Washington,L,Blue,Winter,3.9,Yes,2-Day Shipping,Yes,Yes,43,Debit Card,Every 3 Months
+287,58,Male,Shoes,Footwear,68,Georgia,M,Blue,Fall,3.1,No,Standard,Yes,Yes,8,PayPal,Quarterly
+288,44,Male,Dress,Clothing,69,New York,L,Brown,Spring,4.1,No,2-Day Shipping,No,No,5,Venmo,Bi-Weekly
+289,48,Female,Blouse,Clothing,86,Nevada,L,Red,Summer,3.4,Yes,Free Shipping,No,No,10,PayPal,Quarterly
+290,34,Female,Shorts,Clothing,94,Virginia,S,Beige,Fall,3.1,No,Store Pickup,No,No,4,PayPal,Annually
+291,23,Female,Socks,Clothing,47,Michigan,M,Olive,Fall,4.1,Yes,2-Day Shipping,No,No,13,Credit Card,Every 3 Months
+292,28,Male,Handbag,Accessories,41,Arizona,S,Gray,Summer,4.3,No,Standard,Yes,Yes,45,Cash,Fortnightly
+293,30,Male,Hoodie,Clothing,61,Florida,L,Olive,Summer,4.9,No,Standard,Yes,No,19,PayPal,Monthly
+294,52,Female,Jacket,Outerwear,51,Pennsylvania,S,Black,Spring,4.1,No,Next Day Air,Yes,Yes,30,Bank Transfer,Annually
+295,35,Male,Sneakers,Footwear,68,Pennsylvania,L,Olive,Winter,4.6,No,Express,No,No,25,Venmo,Weekly
+296,59,Female,Sweater,Clothing,80,Virginia,M,Purple,Winter,2.7,Yes,Next Day Air,No,No,3,PayPal,Fortnightly
+297,42,Female,Hoodie,Clothing,100,Michigan,S,Olive,Winter,3.7,No,Standard,Yes,Yes,17,Bank Transfer,Quarterly
+298,22,Female,Pants,Clothing,45,Ohio,XL,Red,Fall,4.0,Yes,Free Shipping,No,No,17,PayPal,Fortnightly
+299,67,Male,Sandals,Footwear,53,Colorado,S,Brown,Winter,3.9,No,Free Shipping,Yes,Yes,24,Debit Card,Fortnightly
+300,65,Male,Coat,Outerwear,62,New York,M,Gray,Winter,4.4,No,Next Day Air,Yes,Yes,12,Credit Card,Monthly
+301,21,Female,Handbag,Accessories,23,California,S,Black,Fall,3.4,Yes,Express,No,No,9,Credit Card,Annually
+302,56,Male,Jeans,Clothing,51,Florida,L,Green,Summer,3.5,No,Standard,Yes,Yes,8,Cash,Quarterly
+303,47,Male,Blouse,Clothing,28,Florida,XL,Green,Spring,3.4,Yes,Free Shipping,Yes,Yes,4,Cash,Bi-Weekly
+304,53,Male,Shirt,Clothing,23,Georgia,M,Green,Winter,3.5,No,Store Pickup,No,No,50,PayPal,Monthly
+305,58,Female,Coat,Outerwear,74,Texas,L,Pink,Summer,3.3,Yes,Express,No,No,10,Credit Card,Bi-Weekly
+306,39,Male,Coat,Outerwear,57,Nevada,S,Gray,Summer,4.3,No,Express,No,No,11,Credit Card,Fortnightly
+307,29,Male,Hat,Accessories,62,Colorado,XL,Olive,Fall,4.1,Yes,Standard,Yes,No,45,PayPal,Every 3 Months
+308,67,Female,Coat,Outerwear,36,Arizona,M,Green,Summer,4.0,No,Store Pickup,Yes,Yes,20,Credit Card,Quarterly
+309,27,Male,Blouse,Clothing,61,Colorado,L,Beige,Fall,,Yes,2-Day Shipping,Yes,Yes,32,Cash,Annually
+310,19,Female,Sneakers,Footwear,55,Oregon,L,Blue,Winter,4.5,Yes,2-Day Shipping,Yes,Yes,47,PayPal,Every 3 Months
+311,26,Male,Backpack,Accessories,84,Virginia,M,Purple,Summer,3.9,Yes,Next Day Air,No,No,26,Credit Card,Bi-Weekly
+312,37,Female,Dress,Clothing,61,Colorado,M,Red,Summer,3.8,Yes,Standard,No,No,39,Cash,Bi-Weekly
+313,53,Female,Boots,Footwear,77,California,M,Beige,Fall,4.4,Yes,Standard,No,No,9,Credit Card,Fortnightly
+314,55,Female,Belt,Accessories,56,California,S,Red,Fall,4.2,Yes,Free Shipping,No,No,47,Debit Card,Bi-Weekly
+315,18,Male,Sunglasses,Accessories,41,Oregon,L,Olive,Winter,3.3,No,Standard,No,No,32,Debit Card,Weekly
+316,39,Female,Belt,Accessories,64,Oregon,S,Olive,Fall,5.0,No,Free Shipping,No,No,30,Credit Card,Monthly
+317,24,Male,Shoes,Footwear,80,Washington,L,Maroon,Spring,3.5,No,2-Day Shipping,Yes,Yes,1,Credit Card,Every 3 Months
+318,32,Male,Jacket,Outerwear,63,Ohio,M,Brown,Winter,4.0,Yes,2-Day Shipping,No,No,48,Bank Transfer,Weekly
+319,40,Female,Hoodie,Clothing,32,Ohio,M,Pink,Winter,3.2,No,Store Pickup,No,No,40,Credit Card,Annually
+320,42,Female,Sandals,Footwear,28,Illinois,M,Purple,Summer,3.2,No,Express,No,No,11,Debit Card,Fortnightly
+321,65,Male,Socks,Clothing,58,Virginia,M,Red,Summer,3.5,No,Express,Yes,No,15,Venmo,Monthly
+322,42,Male,Jacket,Outerwear,100,Georgia,M,Gray,Fall,3.5,No,Standard,Yes,Yes,49,Venmo,Bi-Weekly
+323,18,Male,Jacket,Outerwear,58,Pennsylvania,S,Olive,Summer,3.3,Yes,Standard,Yes,Yes,8,Cash,Annually
+324,31,Male,Coat,Outerwear,54,Michigan,S,Olive,Winter,3.4,No,2-Day Shipping,No,No,7,Cash,Monthly
+325,35,Male,Shorts,Clothing,74,New York,S,Green,Fall,4.9,Yes,Next Day Air,No,No,13,PayPal,Weekly
+326,25,Female,Sweater,Clothing,53,Georgia,XL,Maroon,Winter,4.6,No,Store Pickup,Yes,No,14,Bank Transfer,Every 3 Months
+327,21,Female,Jacket,Outerwear,41,Michigan,L,White,Winter,4.5,No,Free Shipping,No,No,24,Credit Card,Fortnightly
+328,42,Female,Sneakers,Footwear,40,Texas,M,Brown,Summer,3.9,No,2-Day Shipping,Yes,Yes,11,Debit Card,Every 3 Months
+329,63,Male,Belt,Accessories,49,Nevada,M,Red,Fall,3.0,Yes,Express,Yes,No,45,PayPal,Quarterly
+330,26,Female,Shorts,Clothing,100,Oregon,S,Brown,Summer,3.7,Yes,Standard,No,No,16,Cash,Fortnightly
+331,25,Male,Shirt,Clothing,39,Illinois,M,Purple,Fall,,No,Free Shipping,No,No,10,Bank Transfer,Weekly
+332,49,Female,Jacket,Outerwear,61,California,L,Black,Fall,3.4,No,Store Pickup,Yes,Yes,41,Bank Transfer,Every 3 Months
+333,43,Female,Shorts,Clothing,33,Colorado,L,White,Fall,3.4,No,Store Pickup,Yes,Yes,41,PayPal,Weekly
+334,58,Female,Sweater,Clothing,27,Oregon,S,Pink,Winter,4.5,Yes,2-Day Shipping,No,No,7,Debit Card,Bi-Weekly
+335,56,Male,T-shirt,Clothing,33,Ohio,S,Olive,Winter,4.1,No,2-Day Shipping,No,No,24,Cash,Quarterly
+336,70,Female,Blouse,Clothing,45,Washington,S,Brown,Fall,4.1,No,Store Pickup,No,No,15,PayPal,Quarterly
+337,33,Male,Shirt,Clothing,33,Nevada,M,Black,Summer,4.7,Yes,Store Pickup,No,No,16,Credit Card,Weekly
+338,67,Female,Dress,Clothing,88,Michigan,M,White,Winter,4.2,No,2-Day Shipping,Yes,No,19,Venmo,Monthly
+339,34,Female,Gloves,Accessories,49,Florida,XL,Blue,Summer,4.5,Yes,Free Shipping,Yes,Yes,31,Debit Card,Fortnightly
+340,60,Male,Jacket,Outerwear,47,Illinois,S,Gray,Summer,,Yes,Next Day Air,Yes,No,5,Cash,Weekly
+341,60,Male,Dress,Clothing,65,Michigan,M,Pink,Winter,3.4,Yes,Free Shipping,Yes,No,1,Cash,Quarterly
+342,60,Male,Gloves,Accessories,91,Ohio,L,Brown,Winter,3.8,No,Store Pickup,Yes,Yes,6,Credit Card,Fortnightly
+343,21,Male,Sunglasses,Accessories,27,Oregon,L,Olive,Spring,3.6,No,Free Shipping,No,No,40,Bank Transfer,Weekly
+344,43,Male,Jacket,Outerwear,71,Ohio,S,Black,Winter,3.5,No,Store Pickup,Yes,Yes,1,PayPal,Quarterly
+345,32,Male,Sweater,Clothing,70,Florida,M,Blue,Spring,4.6,No,Store Pickup,Yes,Yes,9,Credit Card,Bi-Weekly
+346,19,Male,Sneakers,Footwear,55,Colorado,S,Maroon,Summer,3.8,No,Free Shipping,No,No,17,PayPal,Monthly
+347,51,Male,Dress,Clothing,53,Ohio,L,Brown,Winter,3.4,Yes,Store Pickup,No,No,47,Cash,Fortnightly
+348,36,Female,Socks,Clothing,73,Colorado,XL,White,Spring,4.6,Yes,Express,Yes,Yes,46,Credit Card,Quarterly
+349,55,Female,Hat,Accessories,49,Oregon,M,Brown,Winter,,No,Free Shipping,No,No,47,PayPal,Weekly
+350,27,Female,Pants,Clothing,57,Pennsylvania,M,Purple,Winter,3.1,Yes,Free Shipping,Yes,Yes,37,Venmo,Weekly
+351,26,Female,Hat,Accessories,78,Pennsylvania,XL,White,Summer,4.2,No,Express,No,No,5,Bank Transfer,Weekly
+352,29,Male,Skirt,Clothing,56,California,S,Green,Summer,4.4,No,Store Pickup,Yes,Yes,31,PayPal,Bi-Weekly
+353,27,Female,Shorts,Clothing,69,Illinois,M,Gray,Spring,,No,Standard,Yes,Yes,11,Credit Card,Quarterly
+354,21,Female,Shirt,Clothing,51,Ohio,M,Red,Fall,4.8,No,2-Day Shipping,Yes,Yes,15,Venmo,Fortnightly
+355,24,Male,Hat,Accessories,93,Illinois,M,Beige,Fall,4.7,Yes,2-Day Shipping,Yes,Yes,10,Credit Card,Annually
+356,40,Male,Dress,Clothing,64,Texas,L,Black,Fall,2.9,Yes,Free Shipping,No,No,26,Venmo,Bi-Weekly
+357,55,Male,Blouse,Clothing,67,Florida,L,Green,Winter,4.7,No,Store Pickup,No,No,24,PayPal,Bi-Weekly
+358,57,Male,Sweater,Clothing,86,Ohio,M,Purple,Summer,3.2,No,Next Day Air,Yes,Yes,32,Credit Card,Fortnightly
+359,24,Female,Belt,Accessories,67,Colorado,L,Maroon,Fall,3.7,No,2-Day Shipping,No,No,43,PayPal,Every 3 Months
+360,51,Male,Sunglasses,Accessories,54,Washington,S,Black,Spring,3.4,No,Standard,No,No,8,Cash,Bi-Weekly
+361,24,Female,Sandals,Footwear,50,Colorado,M,Red,Summer,4.3,Yes,Express,Yes,Yes,26,PayPal,Monthly
+362,52,Male,Sandals,Footwear,97,Virginia,S,Brown,Summer,3.8,No,Free Shipping,Yes,No,40,Credit Card,Every 3 Months
+363,48,Female,Jeans,Clothing,33,Florida,L,Olive,Spring,4.3,No,Store Pickup,Yes,Yes,18,Credit Card,Annually
+364,28,Female,Sweater,Clothing,36,Illinois,L,Gray,Summer,3.8,No,2-Day Shipping,No,No,5,Venmo,Fortnightly
+365,37,Male,Hat,Accessories,98,Virginia,M,Beige,Winter,3.6,Yes,Store Pickup,No,No,48,Venmo,Bi-Weekly
+366,28,Male,Shoes,Footwear,40,Virginia,L,Maroon,Spring,4.0,No,Standard,No,No,10,Credit Card,Bi-Weekly
+367,31,Male,Backpack,Accessories,100,New York,L,Beige,Winter,3.7,Yes,2-Day Shipping,Yes,Yes,23,Venmo,Bi-Weekly
+368,42,Male,Sweater,Clothing,52,Arizona,S,Beige,Winter,3.7,No,Express,Yes,Yes,37,Credit Card,Weekly
+369,34,Male,Jacket,Outerwear,61,Illinois,L,Brown,Fall,3.3,No,Express,Yes,Yes,14,Debit Card,Fortnightly
+370,59,Male,Gloves,Accessories,59,Michigan,L,Gray,Summer,3.4,No,Express,No,No,20,PayPal,Every 3 Months
+371,31,Male,Hat,Accessories,53,Washington,M,Olive,Summer,3.2,No,Standard,Yes,Yes,13,Credit Card,Annually
+372,46,Female,Handbag,Accessories,64,Colorado,M,Gray,Fall,4.6,No,Next Day Air,No,No,37,Bank Transfer,Weekly
+373,40,Female,Hoodie,Clothing,65,Oregon,M,Purple,Summer,4.3,No,Standard,No,No,50,Debit Card,Monthly
+374,33,Male,Jeans,Clothing,67,Michigan,S,Beige,Fall,5.0,Yes,Express,Yes,Yes,23,Debit Card,Annually
+375,38,Male,Hat,Accessories,54,Michigan,S,Black,Fall,3.5,No,Standard,No,No,37,Debit Card,Every 3 Months
+376,64,Male,Skirt,Clothing,60,Illinois,M,Purple,Spring,4.1,Yes,Express,Yes,No,42,Cash,Bi-Weekly
+377,70,Male,Scarf,Accessories,74,Virginia,M,Green,Spring,,No,Standard,Yes,No,34,Venmo,Monthly
+378,29,Female,Sandals,Footwear,48,California,M,Maroon,Winter,4.3,No,Store Pickup,No,No,6,Credit Card,Every 3 Months
+379,20,Female,Dress,Clothing,81,California,M,Pink,Summer,4.4,No,Express,Yes,Yes,21,Bank Transfer,Bi-Weekly
+380,50,Male,Coat,Outerwear,79,Colorado,L,Olive,Fall,3.6,No,Standard,No,No,16,Venmo,Monthly
+381,70,Male,Socks,Clothing,41,Ohio,L,Pink,Fall,3.6,No,2-Day Shipping,No,No,36,Credit Card,Fortnightly
+382,47,Male,Skirt,Clothing,92,Texas,M,Purple,Spring,3.2,No,Next Day Air,Yes,No,33,Cash,Monthly
+383,26,Male,Pants,Clothing,80,Washington,M,Purple,Winter,3.3,No,Next Day Air,Yes,Yes,4,Credit Card,Quarterly
+384,45,Male,Pants,Clothing,48,Georgia,M,Olive,Winter,5.0,Yes,Store Pickup,No,No,29,PayPal,Bi-Weekly
+385,56,Male,Hoodie,Clothing,50,Virginia,M,Olive,Spring,4.2,Yes,Free Shipping,No,No,49,Cash,Annually
+386,28,Male,Hoodie,Clothing,84,Nevada,S,Black,Spring,4.1,Yes,Express,No,No,37,Debit Card,Every 3 Months
+387,66,Female,Shirt,Clothing,68,California,L,Olive,Winter,2.5,Yes,Free Shipping,No,No,38,Venmo,Every 3 Months
+388,56,Male,Dress,Clothing,83,California,M,Red,Spring,2.7,No,Free Shipping,Yes,Yes,24,PayPal,Every 3 Months
+389,70,Male,Sandals,Footwear,41,Colorado,S,Green,Fall,4.2,Yes,2-Day Shipping,Yes,Yes,32,Cash,Fortnightly
+390,43,Male,Sandals,Footwear,23,Florida,L,Beige,Winter,5.0,No,Free Shipping,No,No,19,Cash,Bi-Weekly
+391,22,Male,Boots,Footwear,100,California,L,White,Summer,3.7,No,Standard,No,No,1,Debit Card,Annually
+392,42,Female,Dress,Clothing,86,Colorado,S,Black,Spring,4.8,No,2-Day Shipping,Yes,Yes,32,Credit Card,Annually
+393,24,Female,Socks,Clothing,57,Texas,S,White,Spring,2.9,No,Standard,Yes,Yes,28,PayPal,Weekly
+394,38,Female,Jeans,Clothing,75,Texas,M,Olive,Winter,3.6,No,Next Day Air,No,No,50,PayPal,Fortnightly
+395,47,Female,Jacket,Outerwear,45,Oregon,S,Black,Summer,4.4,No,Store Pickup,No,No,36,Credit Card,Bi-Weekly
+396,63,Female,Hoodie,Clothing,71,Washington,L,Red,Summer,2.8,No,Store Pickup,Yes,Yes,49,PayPal,Monthly
+397,32,Female,Gloves,Accessories,38,Washington,L,Beige,Fall,4.4,No,Express,No,No,34,Debit Card,Every 3 Months
+398,55,Male,Gloves,Accessories,69,Ohio,M,Beige,Summer,3.2,No,Store Pickup,No,No,21,Venmo,Bi-Weekly
+399,60,Male,Coat,Outerwear,79,Texas,L,Pink,Summer,3.9,Yes,Standard,Yes,Yes,1,PayPal,Bi-Weekly
+400,28,Female,Jacket,Outerwear,32,Illinois,M,Pink,Winter,4.3,Yes,Express,Yes,Yes,4,Bank Transfer,Every 3 Months
+401,49,Male,Jeans,Clothing,100,Virginia,M,Gray,Summer,4.1,No,2-Day Shipping,No,No,3,Debit Card,Bi-Weekly
+402,54,Female,Hoodie,Clothing,48,Colorado,L,Pink,Spring,4.4,No,2-Day Shipping,Yes,Yes,46,Venmo,Annually
+403,55,Male,Coat,Outerwear,40,Ohio,XL,Blue,Spring,4.0,No,Next Day Air,No,No,2,Venmo,Fortnightly
+404,63,Male,Skirt,Clothing,64,Texas,M,Green,Summer,4.7,Yes,Next Day Air,No,No,2,PayPal,Bi-Weekly
+405,41,Male,Hat,Accessories,85,Texas,M,Black,Fall,4.1,Yes,Express,No,No,30,PayPal,Quarterly
+406,66,Male,Coat,Outerwear,88,Arizona,L,Black,Spring,3.7,Yes,Next Day Air,No,No,14,Credit Card,Fortnightly
+407,48,Female,Skirt,Clothing,79,Texas,L,Blue,Winter,3.9,No,Standard,Yes,Yes,36,Cash,Monthly
+408,32,Female,Dress,Clothing,89,Nevada,M,Beige,Spring,4.9,No,Next Day Air,No,No,14,Credit Card,Bi-Weekly
+409,54,Female,Backpack,Accessories,47,Nevada,L,Black,Spring,5.0,No,Next Day Air,No,No,16,Bank Transfer,Annually
+410,57,Female,Blouse,Clothing,56,Texas,M,Gray,Summer,4.8,No,Express,No,No,29,Debit Card,Annually
+411,19,Male,Socks,Clothing,69,New York,L,Blue,Winter,4.0,No,Store Pickup,No,No,3,PayPal,Bi-Weekly
+412,42,Male,Belt,Accessories,55,Virginia,L,Blue,Winter,4.0,No,Standard,No,No,14,Cash,Quarterly
+413,68,Male,Shirt,Clothing,85,California,S,Purple,Summer,4.9,No,Express,No,No,7,Venmo,Annually
+414,44,Female,Gloves,Accessories,63,Georgia,L,Blue,Spring,4.0,Yes,2-Day Shipping,No,No,10,Debit Card,Bi-Weekly
+415,41,Female,Jacket,Outerwear,64,New York,L,Gray,Fall,3.3,Yes,Store Pickup,Yes,Yes,28,Cash,Bi-Weekly
+416,56,Male,Coat,Outerwear,50,Oregon,S,Olive,Winter,4.7,No,Express,Yes,No,48,Credit Card,Annually
+417,55,Female,Sneakers,Footwear,60,California,S,Green,Fall,4.6,Yes,Standard,No,No,23,PayPal,Every 3 Months
+418,54,Male,Shoes,Footwear,51,Washington,M,Green,Spring,4.1,No,2-Day Shipping,No,No,28,Venmo,Annually
+419,34,Female,Belt,Accessories,53,Pennsylvania,L,White,Fall,4.4,Yes,2-Day Shipping,Yes,No,4,Credit Card,Weekly
+420,32,Male,Handbag,Accessories,68,Florida,L,Maroon,Spring,3.1,Yes,Store Pickup,Yes,Yes,34,Credit Card,Annually
+421,66,Male,Shoes,Footwear,59,Florida,L,Brown,Winter,4.1,No,2-Day Shipping,No,No,9,Cash,Monthly
+422,59,Male,Shorts,Clothing,75,Texas,M,Gray,Summer,4.9,No,Store Pickup,No,No,14,Credit Card,Weekly
+423,22,Female,Coat,Outerwear,57,California,S,White,Fall,4.6,Yes,Free Shipping,No,No,47,Debit Card,Annually
+424,31,Male,Shorts,Clothing,100,Texas,M,Green,Summer,5.0,No,Next Day Air,No,No,31,Debit Card,Bi-Weekly
+425,33,Male,Backpack,Accessories,43,Colorado,M,Purple,Summer,4.5,No,Free Shipping,No,No,39,Venmo,Bi-Weekly
+426,41,Male,Shorts,Clothing,56,Nevada,S,Brown,Fall,4.7,Yes,Free Shipping,No,No,36,Cash,Every 3 Months
+427,47,Male,Shirt,Clothing,77,Nevada,S,Blue,Winter,3.6,No,Standard,Yes,Yes,43,Venmo,Annually
+428,56,Female,Jacket,Outerwear,76,Texas,S,Black,Summer,3.0,No,Free Shipping,No,No,11,Cash,Quarterly
+429,23,Male,Skirt,Clothing,52,Michigan,L,Black,Summer,3.9,No,Standard,Yes,Yes,6,Debit Card,Weekly
+430,39,Male,Hoodie,Clothing,43,Illinois,XL,Gray,Fall,3.7,No,Next Day Air,No,No,21,PayPal,Weekly
+431,59,Female,Jacket,Outerwear,71,Florida,M,Red,Spring,3.2,Yes,Store Pickup,Yes,Yes,8,Cash,Annually
+432,55,Female,Hat,Accessories,52,Michigan,M,Green,Fall,2.8,Yes,Standard,Yes,No,34,Venmo,Quarterly
+433,62,Female,Sandals,Footwear,100,Michigan,L,Beige,Spring,4.3,No,Standard,No,No,34,PayPal,Fortnightly
+434,19,Female,Hoodie,Clothing,35,Ohio,M,Green,Fall,4.1,Yes,Express,Yes,No,6,PayPal,Bi-Weekly
+435,29,Male,Sandals,Footwear,74,New York,M,Black,Winter,3.5,No,Store Pickup,No,No,18,Venmo,Fortnightly
+436,18,Male,Blouse,Clothing,53,Pennsylvania,M,Red,Fall,4.3,No,2-Day Shipping,No,No,50,Debit Card,Quarterly
+437,66,Female,Coat,Outerwear,43,Illinois,M,Olive,Winter,2.8,Yes,Standard,No,No,45,Credit Card,Every 3 Months
+438,48,Female,Scarf,Accessories,56,Colorado,XL,White,Fall,3.5,No,2-Day Shipping,Yes,Yes,26,Venmo,Monthly
+439,65,Male,Jacket,Outerwear,77,Michigan,M,Purple,Summer,3.8,Yes,Standard,Yes,Yes,49,Debit Card,Weekly
+440,37,Male,Shorts,Clothing,55,Florida,M,Brown,Spring,,No,Standard,No,No,19,PayPal,Fortnightly
+441,52,Female,Skirt,Clothing,55,Texas,M,Red,Fall,3.8,Yes,2-Day Shipping,No,No,32,Venmo,Fortnightly
+442,29,Female,Shirt,Clothing,66,Washington,M,Beige,Summer,3.4,No,Free Shipping,No,No,31,PayPal,Annually
+443,24,Male,Hat,Accessories,59,Nevada,L,Pink,Summer,4.2,Yes,Express,No,No,47,PayPal,Fortnightly
+444,66,Male,Sandals,Footwear,62,Arizona,L,Blue,Summer,3.4,Yes,Standard,No,No,15,Debit Card,Weekly
+445,25,Female,Hat,Accessories,57,Colorado,L,Blue,Fall,3.0,No,Store Pickup,No,No,28,Bank Transfer,Quarterly
+446,34,Female,Hoodie,Clothing,39,Illinois,S,Gray,Winter,,Yes,2-Day Shipping,No,No,17,Cash,Bi-Weekly
+447,47,Female,Dress,Clothing,77,Texas,M,Beige,Spring,3.8,No,2-Day Shipping,No,No,23,Debit Card,Quarterly
+448,39,Male,Pants,Clothing,53,Florida,M,Brown,Fall,4.6,No,Express,No,No,3,Cash,Fortnightly
+449,27,Female,Dress,Clothing,33,Ohio,L,Black,Summer,3.8,No,Standard,Yes,Yes,2,Venmo,Weekly
+450,63,Male,Blouse,Clothing,75,Florida,S,Purple,Summer,4.9,Yes,2-Day Shipping,No,No,22,PayPal,Quarterly
+451,69,Female,Sandals,Footwear,62,Illinois,M,Purple,Winter,3.3,No,Free Shipping,No,No,42,Credit Card,Fortnightly
+452,23,Male,Boots,Footwear,22,Ohio,XL,Purple,Winter,3.6,No,Standard,No,No,9,Cash,Quarterly
+453,57,Male,Gloves,Accessories,68,Nevada,M,Olive,Summer,5.0,Yes,Store Pickup,No,No,40,PayPal,Bi-Weekly
+454,68,Male,Sandals,Footwear,74,Washington,XL,Beige,Spring,4.3,Yes,Express,Yes,Yes,3,Cash,Weekly
+455,67,Male,Hoodie,Clothing,65,New York,M,Beige,Spring,4.4,Yes,Store Pickup,No,No,16,Credit Card,Annually
+456,29,Female,Belt,Accessories,100,Ohio,M,Gray,Spring,3.3,No,Standard,No,No,32,Credit Card,Every 3 Months
+457,23,Female,Blouse,Clothing,81,Oregon,L,Pink,Fall,3.1,No,Free Shipping,No,No,25,Credit Card,Annually
+458,32,Male,T-shirt,Clothing,50,Nevada,XL,Green,Fall,4.1,Yes,Express,No,No,35,Debit Card,Fortnightly
+459,29,Female,Sneakers,Footwear,57,Arizona,L,Red,Spring,3.4,Yes,Express,Yes,Yes,6,Credit Card,Bi-Weekly
+460,23,Female,Shoes,Footwear,62,Michigan,M,White,Fall,5.0,No,Free Shipping,No,No,18,Credit Card,Weekly
+461,65,Male,Jacket,Outerwear,66,Washington,M,Purple,Summer,4.0,No,Free Shipping,No,No,5,PayPal,Annually
+462,63,Male,Belt,Accessories,99,Ohio,M,Brown,Fall,3.7,Yes,Standard,No,No,48,Credit Card,Annually
+463,33,Female,Dress,Clothing,77,Arizona,L,Purple,Spring,3.3,No,Store Pickup,No,No,37,Bank Transfer,Monthly
+464,50,Female,Pants,Clothing,66,Ohio,XL,Brown,Winter,3.3,No,2-Day Shipping,No,No,35,Cash,Annually
+465,26,Male,Sneakers,Footwear,68,Arizona,S,Brown,Spring,4.4,No,2-Day Shipping,No,No,13,Venmo,Monthly
+466,52,Female,Hat,Accessories,31,Ohio,M,Olive,Spring,4.3,No,Store Pickup,No,No,1,Venmo,Monthly
+467,51,Female,Boots,Footwear,61,New York,M,Purple,Fall,3.9,No,Free Shipping,No,No,41,PayPal,Monthly
+468,53,Female,Boots,Footwear,73,Oregon,L,Olive,Winter,4.5,No,Next Day Air,No,No,23,Credit Card,Fortnightly
+469,42,Female,Sandals,Footwear,74,Nevada,M,Brown,Winter,2.5,No,Free Shipping,Yes,Yes,39,PayPal,Fortnightly
+470,19,Male,Jacket,Outerwear,71,Oregon,S,White,Spring,4.4,Yes,2-Day Shipping,No,No,28,Credit Card,Weekly
+471,48,Male,Handbag,Accessories,60,Colorado,L,Olive,Winter,3.7,No,Free Shipping,No,No,48,Bank Transfer,Annually
+472,60,Male,Backpack,Accessories,90,Virginia,S,Green,Spring,4.1,Yes,Express,No,No,15,Venmo,Quarterly
+473,64,Male,Dress,Clothing,97,Florida,S,White,Winter,4.0,No,2-Day Shipping,Yes,Yes,34,PayPal,Weekly
+474,28,Male,Jeans,Clothing,46,Michigan,L,Purple,Summer,3.7,No,Store Pickup,Yes,Yes,12,Cash,Weekly
+475,62,Male,Coat,Outerwear,93,Illinois,S,Green,Fall,4.7,Yes,2-Day Shipping,No,No,26,Venmo,Quarterly
+476,36,Male,Sunglasses,Accessories,60,Texas,L,Gray,Spring,2.6,No,Store Pickup,No,No,37,Credit Card,Every 3 Months
+477,52,Female,Boots,Footwear,55,Ohio,M,Purple,Fall,3.5,No,Standard,No,No,19,PayPal,Quarterly
+478,51,Female,Sandals,Footwear,38,Florida,S,Green,Summer,4.4,No,Express,No,No,23,Venmo,Bi-Weekly
+479,52,Female,Socks,Clothing,69,Oregon,M,Beige,Summer,3.7,Yes,Next Day Air,No,No,33,Venmo,Bi-Weekly
+480,26,Male,Blouse,Clothing,45,Virginia,L,Gray,Fall,3.9,Yes,2-Day Shipping,No,No,18,Credit Card,Fortnightly
+481,46,Female,Boots,Footwear,36,Arizona,M,Blue,Spring,3.0,No,Standard,No,No,6,PayPal,Quarterly
+482,18,Male,Hoodie,Clothing,58,Michigan,M,Red,Fall,3.3,No,2-Day Shipping,No,No,30,Credit Card,Every 3 Months
+483,29,Female,Sandals,Footwear,20,Arizona,L,Beige,Winter,3.4,Yes,2-Day Shipping,No,No,9,Venmo,Weekly
+484,42,Male,Pants,Clothing,66,Michigan,S,Olive,Spring,3.7,Yes,2-Day Shipping,Yes,Yes,29,Cash,Bi-Weekly
+485,26,Male,Jacket,Outerwear,91,Virginia,S,Gray,Winter,4.0,Yes,Next Day Air,Yes,Yes,1,Venmo,Weekly
+486,52,Male,Coat,Outerwear,44,Georgia,M,Pink,Winter,3.6,Yes,Store Pickup,No,No,45,Cash,Monthly
+487,34,Female,Sunglasses,Accessories,55,Arizona,M,Purple,Fall,4.2,No,Free Shipping,No,No,28,Credit Card,Every 3 Months
+488,30,Female,Shirt,Clothing,96,Georgia,M,Maroon,Winter,5.0,No,Free Shipping,No,No,25,Cash,Quarterly
+489,22,Male,Sneakers,Footwear,68,New York,L,Olive,Fall,3.6,No,Express,No,No,3,Credit Card,Annually
+490,23,Female,T-shirt,Clothing,43,Georgia,XL,Black,Summer,3.9,No,2-Day Shipping,No,No,24,Venmo,Quarterly
+491,33,Female,T-shirt,Clothing,100,Florida,M,Maroon,Summer,4.5,Yes,Store Pickup,Yes,Yes,38,Credit Card,Monthly
+492,70,Male,Sunglasses,Accessories,55,California,S,Maroon,Summer,3.6,No,2-Day Shipping,Yes,Yes,19,Debit Card,Every 3 Months
+493,57,Female,Pants,Clothing,49,Virginia,L,White,Spring,2.5,No,Standard,No,No,36,PayPal,Quarterly
+494,39,Female,Sunglasses,Accessories,47,Nevada,M,White,Spring,3.4,No,Standard,No,No,25,Venmo,Every 3 Months
+495,37,Female,Jewelry,Accessories,37,Oregon,M,Beige,Winter,4.1,No,Next Day Air,No,No,30,Credit Card,Monthly
+496,58,Female,Sandals,Footwear,59,Pennsylvania,L,Purple,Spring,3.7,No,Free Shipping,Yes,Yes,44,Credit Card,Annually
+497,35,Male,T-shirt,Clothing,69,New York,XL,Beige,Spring,4.8,Yes,Store Pickup,Yes,Yes,15,Bank Transfer,Bi-Weekly
+498,48,Female,Dress,Clothing,20,Illinois,M,Black,Spring,4.6,No,2-Day Shipping,Yes,Yes,47,PayPal,Weekly
+499,29,Male,T-shirt,Clothing,72,Colorado,L,Purple,Fall,3.8,Yes,Free Shipping,Yes,Yes,41,Credit Card,Every 3 Months
+500,64,Male,Sweater,Clothing,92,California,S,Red,Fall,4.7,No,Express,Yes,Yes,47,Venmo,Fortnightly
+501,57,Female,Sweater,Clothing,99,Colorado,S,Gray,Fall,3.8,Yes,Express,Yes,Yes,35,Credit Card,Bi-Weekly
+502,50,Male,Blouse,Clothing,82,Oregon,M,Green,Winter,2.5,Yes,Next Day Air,No,No,33,Credit Card,Quarterly
+503,47,Male,Socks,Clothing,66,Colorado,S,Gray,Winter,3.0,No,Standard,Yes,Yes,46,Credit Card,Weekly
+504,70,Female,Blouse,Clothing,100,California,S,Olive,Spring,3.4,No,2-Day Shipping,No,No,44,Credit Card,Quarterly
+505,62,Female,Jeans,Clothing,90,Arizona,XL,Brown,Fall,3.3,Yes,2-Day Shipping,Yes,No,14,Venmo,Weekly
+506,39,Female,Sunglasses,Accessories,59,Oregon,M,Pink,Summer,4.1,No,2-Day Shipping,Yes,Yes,9,PayPal,Every 3 Months
+507,32,Female,Shoes,Footwear,21,Michigan,M,Red,Summer,5.0,No,Free Shipping,No,No,41,Credit Card,Every 3 Months
+508,36,Female,Dress,Clothing,95,Virginia,L,Purple,Summer,4.1,Yes,Next Day Air,Yes,No,23,Bank Transfer,Fortnightly
+509,69,Female,Pants,Clothing,52,Colorado,S,Brown,Spring,3.1,No,Standard,Yes,Yes,5,Debit Card,Fortnightly
+510,63,Female,Blouse,Clothing,47,New York,M,White,Winter,2.5,Yes,Store Pickup,No,No,44,Venmo,Monthly
+511,48,Male,Handbag,Accessories,73,Ohio,L,White,Winter,3.5,Yes,Standard,No,No,31,Debit Card,Annually
+512,44,Female,Belt,Accessories,80,Florida,XL,Green,Summer,3.4,No,Express,Yes,Yes,34,Cash,Fortnightly
+513,64,Male,Skirt,Clothing,67,Arizona,L,Green,Fall,3.8,No,Next Day Air,No,No,10,PayPal,Every 3 Months
+514,46,Female,Boots,Footwear,95,Pennsylvania,M,Olive,Summer,3.8,No,Free Shipping,No,No,21,Venmo,Weekly
+515,58,Female,Socks,Clothing,68,New York,M,Red,Fall,4.4,Yes,Next Day Air,No,No,9,Bank Transfer,Bi-Weekly
+516,50,Male,Belt,Accessories,79,Washington,M,Purple,Fall,4.0,No,Express,No,No,43,Credit Card,Monthly
+517,48,Female,Sunglasses,Accessories,83,Florida,XL,Pink,Summer,3.6,Yes,Store Pickup,No,No,12,Credit Card,Monthly
+518,33,Male,Sneakers,Footwear,69,Illinois,XL,Purple,Winter,4.9,Yes,Next Day Air,Yes,Yes,10,Debit Card,Annually
+519,63,Female,Gloves,Accessories,78,Washington,M,Gray,Summer,3.2,No,Free Shipping,No,No,30,Debit Card,Weekly
+520,21,Female,Sneakers,Footwear,100,Colorado,M,Black,Summer,4.2,No,Next Day Air,Yes,No,5,PayPal,Quarterly
+521,27,Female,Sandals,Footwear,54,Oregon,L,Beige,Winter,3.2,No,Next Day Air,No,No,33,Cash,Quarterly
+522,62,Female,Boots,Footwear,64,California,L,Gray,Summer,4.5,No,Store Pickup,No,No,49,Credit Card,Bi-Weekly
+523,63,Female,Sneakers,Footwear,42,New York,L,Red,Spring,5.0,Yes,Store Pickup,No,No,13,Debit Card,Quarterly
+524,34,Female,Socks,Clothing,58,New York,M,Gray,Fall,4.1,Yes,Free Shipping,No,No,28,Debit Card,Fortnightly
+525,50,Male,Shirt,Clothing,81,Pennsylvania,M,Blue,Fall,4.0,No,2-Day Shipping,Yes,Yes,39,Cash,Monthly
+526,47,Male,Shorts,Clothing,59,Colorado,L,Green,Fall,4.3,No,Store Pickup,No,No,31,Credit Card,Every 3 Months
+527,43,Male,Jeans,Clothing,70,Virginia,XL,Red,Fall,4.7,Yes,Standard,No,No,35,Debit Card,Bi-Weekly
+528,47,Female,Sneakers,Footwear,86,Texas,M,Pink,Summer,3.1,No,Express,Yes,No,24,Bank Transfer,Quarterly
+529,19,Male,Blouse,Clothing,50,Pennsylvania,L,Green,Winter,4.7,Yes,Standard,Yes,Yes,28,Credit Card,Every 3 Months
+530,19,Male,Handbag,Accessories,68,Arizona,S,White,Fall,3.5,No,Free Shipping,No,No,20,Debit Card,Weekly
+531,57,Female,Coat,Outerwear,45,Oregon,L,Brown,Winter,3.1,No,Express,No,No,40,Credit Card,Every 3 Months
+532,33,Female,T-shirt,Clothing,37,Nevada,S,Beige,Fall,3.9,No,Free Shipping,No,No,7,Venmo,Quarterly
+533,23,Male,T-shirt,Clothing,60,Nevada,XL,Gray,Summer,2.9,No,2-Day Shipping,No,No,8,Bank Transfer,Every 3 Months
+534,55,Male,Backpack,Accessories,46,New York,L,Purple,Fall,4.4,Yes,Standard,No,No,24,Credit Card,Every 3 Months
+535,32,Female,Blouse,Clothing,76,Texas,M,Blue,Winter,4.6,Yes,Next Day Air,No,No,25,Bank Transfer,Every 3 Months
+536,21,Female,Sunglasses,Accessories,78,Illinois,XL,Blue,Summer,3.3,Yes,Store Pickup,Yes,Yes,22,Cash,Every 3 Months
+537,40,Female,Sweater,Clothing,66,Michigan,L,White,Summer,3.0,No,Express,Yes,Yes,23,PayPal,Fortnightly
+538,46,Male,Scarf,Accessories,56,Ohio,S,Maroon,Summer,4.3,No,Next Day Air,Yes,Yes,29,Credit Card,Annually
+539,57,Female,Socks,Clothing,45,Arizona,S,Green,Fall,3.8,No,Standard,No,No,9,Credit Card,Annually
+540,32,Female,Sweater,Clothing,95,Virginia,L,Pink,Spring,4.6,No,Express,No,No,43,Credit Card,Quarterly
+541,36,Male,Gloves,Accessories,51,Pennsylvania,L,Black,Spring,4.1,Yes,2-Day Shipping,No,No,25,Debit Card,Monthly
+542,27,Male,Skirt,Clothing,34,Georgia,M,Blue,Spring,,Yes,Free Shipping,Yes,Yes,37,Debit Card,Fortnightly
+543,50,Female,Sandals,Footwear,49,Colorado,M,Blue,Spring,3.3,No,Express,Yes,Yes,45,Credit Card,Annually
+544,39,Female,Socks,Clothing,92,Colorado,S,Brown,Summer,2.9,Yes,Next Day Air,No,No,7,Debit Card,Monthly
+545,20,Male,T-shirt,Clothing,47,Ohio,XL,White,Spring,3.8,Yes,Free Shipping,Yes,Yes,1,PayPal,Weekly
+546,40,Male,Coat,Outerwear,94,Washington,XL,Red,Winter,4.3,No,Standard,No,No,33,Credit Card,Quarterly
+547,70,Female,Jacket,Outerwear,88,Oregon,XL,Gray,Spring,2.9,Yes,Free Shipping,No,No,9,Cash,Bi-Weekly
+548,34,Female,Gloves,Accessories,25,Ohio,S,Blue,Winter,3.2,No,Next Day Air,No,No,23,Credit Card,Bi-Weekly
+549,38,Male,Sandals,Footwear,89,Colorado,L,Pink,Fall,4.1,Yes,Express,No,No,36,Venmo,Weekly
+550,22,Female,Handbag,Accessories,88,Ohio,M,Green,Summer,4.9,Yes,Store Pickup,No,No,50,Venmo,Quarterly
+551,45,Male,Backpack,Accessories,76,Michigan,S,Maroon,Fall,4.7,Yes,Free Shipping,Yes,No,2,Cash,Monthly
+552,38,Male,Shorts,Clothing,66,Pennsylvania,XL,Brown,Winter,4.7,No,Standard,No,No,44,Credit Card,Quarterly
+553,46,Male,Dress,Clothing,69,New York,L,Green,Spring,3.8,Yes,Store Pickup,No,No,1,PayPal,Weekly
+554,21,Female,Boots,Footwear,65,Florida,M,Pink,Spring,3.8,No,Free Shipping,Yes,Yes,3,Cash,Annually
+555,38,Female,Jewelry,Accessories,87,Texas,L,Red,Fall,3.8,Yes,Store Pickup,No,No,14,Venmo,Bi-Weekly
+556,19,Female,Blouse,Clothing,88,Virginia,XL,Red,Winter,3.0,Yes,Standard,Yes,Yes,2,Debit Card,Monthly
+557,65,Male,Skirt,Clothing,55,Ohio,XL,Purple,Spring,4.0,No,Express,No,No,2,Credit Card,Weekly
+558,36,Female,Boots,Footwear,63,Oregon,M,Beige,Summer,3.1,No,2-Day Shipping,Yes,Yes,12,Debit Card,Weekly
+559,21,Female,Sunglasses,Accessories,54,New York,M,Gray,Winter,4.9,No,Express,No,No,24,Debit Card,Bi-Weekly
+560,37,Female,Sweater,Clothing,67,Florida,L,Purple,Fall,3.3,No,Express,Yes,Yes,34,Cash,Every 3 Months
+561,44,Male,Skirt,Clothing,100,California,M,Red,Fall,4.1,No,Next Day Air,No,No,27,PayPal,Every 3 Months
+562,27,Female,Sweater,Clothing,81,Virginia,M,Black,Fall,4.9,No,Store Pickup,No,No,36,PayPal,Every 3 Months
+563,57,Male,Pants,Clothing,52,Virginia,S,Red,Fall,4.4,No,Store Pickup,Yes,Yes,35,PayPal,Fortnightly
+564,66,Female,Shirt,Clothing,83,Texas,M,Beige,Winter,3.9,Yes,Next Day Air,Yes,No,47,Debit Card,Quarterly
+565,23,Female,Dress,Clothing,86,Ohio,S,Brown,Winter,4.0,Yes,Store Pickup,No,No,32,Bank Transfer,Bi-Weekly
+566,41,Male,Boots,Footwear,57,Illinois,M,Olive,Fall,4.7,Yes,2-Day Shipping,No,No,12,Venmo,Weekly
+567,36,Male,Sandals,Footwear,51,Illinois,S,Gray,Spring,4.3,Yes,Free Shipping,No,No,43,Cash,Bi-Weekly
+568,31,Male,Gloves,Accessories,69,Nevada,M,Black,Fall,3.9,No,Express,Yes,No,49,Credit Card,Bi-Weekly
+569,67,Male,Pants,Clothing,52,Michigan,M,Gray,Spring,4.8,No,Express,No,No,23,Venmo,Weekly
+570,66,Female,Handbag,Accessories,37,Pennsylvania,M,Gray,Summer,3.5,No,Express,No,No,29,PayPal,Fortnightly
+571,32,Male,Shorts,Clothing,51,Michigan,L,Green,Summer,5.0,Yes,Store Pickup,No,No,42,Credit Card,Annually
+572,39,Male,Sneakers,Footwear,84,Virginia,M,Gray,Fall,4.2,No,2-Day Shipping,No,No,36,Bank Transfer,Quarterly
+573,35,Female,Backpack,Accessories,44,Washington,M,Maroon,Winter,3.9,No,Store Pickup,No,No,34,Debit Card,Annually
+574,42,Male,Handbag,Accessories,47,Nevada,L,Brown,Winter,3.7,No,Express,No,No,29,Bank Transfer,Bi-Weekly
+575,69,Female,Backpack,Accessories,76,Florida,L,Beige,Spring,4.7,No,2-Day Shipping,Yes,Yes,7,PayPal,Bi-Weekly
+576,44,Female,Sunglasses,Accessories,68,California,S,Red,Winter,3.2,No,Store Pickup,No,No,45,Debit Card,Fortnightly
+577,50,Female,Sandals,Footwear,100,Illinois,XL,Red,Summer,4.2,No,2-Day Shipping,No,No,48,Venmo,Annually
+578,38,Female,Sneakers,Footwear,55,Illinois,L,Brown,Fall,3.2,Yes,Free Shipping,No,No,26,Credit Card,Fortnightly
+579,37,Female,Coat,Outerwear,62,California,S,Purple,Summer,3.0,Yes,Next Day Air,Yes,Yes,4,Credit Card,Monthly
+580,42,Male,Jewelry,Accessories,47,Arizona,L,Maroon,Fall,4.0,No,Express,No,No,28,Credit Card,Every 3 Months
+581,48,Female,Boots,Footwear,61,New York,XL,Brown,Winter,4.1,Yes,Next Day Air,Yes,Yes,1,Debit Card,Every 3 Months
+582,67,Female,Sweater,Clothing,71,Georgia,S,Green,Winter,4.3,Yes,2-Day Shipping,No,No,12,Debit Card,Quarterly
+583,41,Female,Hat,Accessories,48,Illinois,M,Blue,Spring,2.9,No,Express,No,No,36,Venmo,Annually
+584,28,Male,Skirt,Clothing,62,Pennsylvania,M,Purple,Summer,3.6,Yes,Standard,No,No,24,Credit Card,Annually
+585,53,Female,Jeans,Clothing,55,California,L,Purple,Winter,4.3,No,Express,Yes,Yes,14,Debit Card,Quarterly
+586,59,Male,Hoodie,Clothing,53,Florida,M,White,Summer,2.9,No,2-Day Shipping,No,No,24,Venmo,Bi-Weekly
+587,20,Male,Coat,Outerwear,31,Florida,M,Gray,Spring,5.0,No,Next Day Air,No,No,37,Cash,Bi-Weekly
+588,66,Female,Hoodie,Clothing,100,Ohio,S,Gray,Summer,4.6,No,Standard,No,No,33,Venmo,Fortnightly
+589,32,Male,Blouse,Clothing,73,New York,XL,Black,Spring,3.5,No,Express,Yes,Yes,46,Credit Card,Every 3 Months
+590,26,Female,Handbag,Accessories,63,Arizona,L,White,Winter,4.5,No,Express,No,No,26,Credit Card,Bi-Weekly
+591,51,Male,Shoes,Footwear,26,Illinois,M,Brown,Winter,,Yes,Next Day Air,Yes,Yes,34,Cash,Quarterly
+592,43,Female,Shoes,Footwear,73,Colorado,M,White,Winter,3.9,Yes,Standard,No,No,12,Cash,Monthly
+593,56,Male,Coat,Outerwear,54,Illinois,M,Gray,Spring,3.2,Yes,Express,Yes,Yes,49,PayPal,Bi-Weekly
+594,41,Male,Blouse,Clothing,80,Georgia,L,Pink,Spring,4.2,No,Standard,No,No,20,Debit Card,Every 3 Months
+595,56,Female,Jacket,Outerwear,57,Arizona,M,Maroon,Spring,3.7,Yes,Next Day Air,No,No,10,Bank Transfer,Bi-Weekly
+596,55,Female,Shorts,Clothing,20,Washington,M,Olive,Fall,4.0,No,Free Shipping,Yes,Yes,9,Debit Card,Annually
+597,18,Male,Blouse,Clothing,57,Illinois,S,Blue,Spring,3.0,No,Free Shipping,No,No,26,Cash,Bi-Weekly
+598,26,Male,Coat,Outerwear,50,Texas,L,Green,Fall,4.3,No,Standard,No,No,33,Credit Card,Every 3 Months
+599,57,Male,Sunglasses,Accessories,53,Colorado,M,Maroon,Spring,2.9,No,Standard,Yes,Yes,33,Debit Card,Weekly
+600,44,Male,Jeans,Clothing,72,Texas,M,Blue,Spring,2.9,No,Express,Yes,Yes,46,PayPal,Weekly
